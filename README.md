@@ -27,6 +27,7 @@ Food Delivery App (Assignment 5 – Responsive Website Capstone)
 ## How to Run
 1. Download or clone the repository.
 2. Open `index.html` in any web browser.
+3. https://verchusprabhaker.github.io/capstone-Verchus-Prabhaker-lab5/
 
 ## Screenshots
 ![Desktop](screenshot-desktop.png)

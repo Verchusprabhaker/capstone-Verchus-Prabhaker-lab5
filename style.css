@@ -266,7 +266,22 @@ nav a:hover {
   animation: fadeSlide 1s ease;
 }
 
+.hero .btn {
+  display: inline-block;
+  background-color: var(--primary, #ff4b4b);
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
 
+.hero .btn:hover {
+  background-color: var(--primary-dark, #d93636);
+  transform: translateY(-3px);
+}
 /* Tablet */
 @media (max-width: 1024px) {
   .hero h2 { font-size: 2.2rem; }
